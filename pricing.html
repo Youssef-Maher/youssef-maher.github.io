@@ -3,7 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>الأسعار والخطط - يوسف ماهر</title>
+    <meta
+      name="description"
+      content="خطط الأسعار والباقات لتطوير المدونات ومواقع الشركات مع يوسف ماهر."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%230d6245'/%3E%3C/svg%3E"
+    />
+    <title>الأسعار والخطط | يوسف ماهر</title>
 
     <!-- Bootstrap 5 CSS (RTL) -->
     <link
@@ -30,12 +39,10 @@
   </head>
   <body>
     <!-- 1. قائمة التنقل (Navbar) -->
-    <nav
-      class="navbar navbar-expand-lg sticky-top bg-white border-bottom custom-navbar"
-    >
+    <nav class="navbar navbar-expand-lg sticky-top custom-navbar">
       <div class="container py-2">
-        <a class="navbar-brand fw-black text-dark-blue fs-3" href="/"
-          >يُوسُف<span class="text-emerald">.</span></a
+        <a class="navbar-brand fw-black text-dark-ink fs-3" href="/"
+          >يُوسُف<span class="text-brand-green">.</span></a
         >
         <button
           class="navbar-toggler"
@@ -44,40 +51,26 @@
           data-bs-target="#navbarNav"
           aria-controls="navbarNav"
           aria-expanded="false"
-          aria-label="Toggle navigation"
+          aria-label="تبديل القائمة"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-medium gap-3">
             <li class="nav-item">
-              <a class="nav-link text-secondary-dark hover-blue" href="/"
-                >الرئيسية</a
-              >
+              <a class="nav-link" href="/">الرئيسية</a>
             </li>
             <li class="nav-item">
-              <a
-                class="nav-link text-secondary-dark hover-blue"
-                href="/#services"
-                >الخدمات</a
-              >
+              <a class="nav-link" href="/#services">الخدمات</a>
             </li>
             <li class="nav-item">
-              <a
-                class="nav-link text-secondary-dark hover-blue"
-                href="/projects"
-                >معرض الأعمال</a
-              >
+              <a class="nav-link" href="/projects">معرض الأعمال</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link text-primary-blue fw-bold" href="/pricing"
-                >الأسعار</a
-              >
+              <a class="nav-link active-link" href="/pricing">الأسعار</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link text-secondary-dark hover-blue" href="/#why-me"
-                >لماذا أنا؟</a
-              >
+              <a class="nav-link" href="/#why-me">لماذا أنا؟</a>
             </li>
           </ul>
           <div class="d-flex">
@@ -85,8 +78,9 @@
               href="https://wa.me/201117852122"
               target="_blank"
               rel="noopener noreferrer"
-              class="btn btn-emerald rounded-pill px-4 py-2 fw-bold shadow-sm d-flex align-items-center gap-2"
+              class="btn btn-brand rounded-pill px-4 py-2 fw-bold shadow-sm d-inline-flex align-items-center gap-2"
             >
+              <i class="bi bi-whatsapp"></i>
               <span>تواصل واتساب</span>
             </a>
           </div>
@@ -95,194 +89,177 @@
     </nav>
 
     <!-- 2. عنوان الصفحة الرئيسي (Header) -->
-    <section class="py-5 bg-light text-center">
+    <section class="py-5 bg-surface-cream text-center">
       <div class="container py-4">
-        <span
-          class="badge bg-emerald-subtle text-emerald px-3 py-2 rounded-pill fw-semibold mb-3"
-        >
+        <span class="pill-badge mb-3">
+          <span class="pill-dot"></span>
           خطط أسعار مرنة وشفافة
         </span>
-        <h1 class="fw-black text-dark-blue mb-3 fs-1">
+        <h1 class="fw-black text-dark-ink mb-3 display-5">
           استثمر في منصة رقمية تنمي أعمالك
         </h1>
-        <p class="text-muted mx-auto fs-5" style="max-width: 600px">
-          اختر الباقة المناسبة لمتطلباتك ، أو تواصل معي للحصول على تسعير مخصص
+        <p class="text-muted-ink mx-auto fs-5 m-0" style="max-width: 620px">
+          اختر الباقة المناسبة لمتطلباتك، أو تواصل معي للحصول على تسعير مخصص
           لمشروعك.
         </p>
       </div>
     </section>
 
     <!-- 3. كروت الأسعار (Pricing Cards) -->
-    <section class="py-5 bg-white">
-      <div class="container">
-        <div class="row g-4 justify-content-center">
-          <!-- الباقة الأولى: صفحات الهبوط والمواقع التعريفية -->
+    <section class="pb-5 bg-surface-cream">
+      <div class="container pb-4">
+        <div class="row g-4 justify-content-center align-items-stretch">
+          <!-- الباقة الأولى: المدونات -->
           <div class="col-md-6 col-lg-5">
-            <div
-              class="card h-100 border p-4 rounded-4 shadow-sm custom-price-card"
-            >
-              <div class="mb-4">
-                <h3 class="fw-bold text-dark-blue mb-2 fs-4">المدونات</h3>
-                <p class="text-muted card-text-sm">
+            <div class="pricing-card h-100 p-4 p-lg-5 d-flex flex-column">
+              <div>
+                <h2 class="fw-bold text-dark-ink mb-2 fs-4">المدونات</h2>
+                <p class="text-muted-ink card-text-sm mb-4">
                   مصممة للمدونين، صناع المحتوى، والشركات التي تبحث عن أداء متقدم
                   ومساحات تدوين وتصنيفات غير محدودة.
                 </p>
-                <div class="d-flex align-items-baseline gap-2 my-3">
-                  <span class="text-muted card-text-sm"> تبدأ من </span>
-                  <span class="fs-1 fw-black text-primary-blue">800 ر.س</span>
+                <div class="d-flex align-items-baseline gap-2 mb-1">
+                  <span class="text-muted-ink text-xs fw-medium">تبدأ من</span>
+                  <span class="fs-1 fw-black text-dark-ink">1000</span>
+                  <span class="fw-bold text-dark-ink">ر.س</span>
                 </div>
-                <div class="d-flex align-items-baseline gap-2 my-3">
-                  <span class="text-muted card-text-sm"> بدلا من</span>
-
-                  <span
-                    class="card-text text-decoration-line-through"
-                    style="font-size: 20px"
-                    >1000</span
-                  >
-                  <span class="text-muted card-text-sm"> غير شاملة الدومين والاستضافة (تبدأ من 133 ريال لمدة عام)</span>
-                   
-                  </span>
+                <div class="text-muted-ink text-xs mb-1">
+                  بدلاً من <span class="text-decoration-line-through">1300</span>
                 </div>
-                <span
-                  class="badge bg-light-blue text-dark-blue rounded-pill px-3 py-1 fw-semibold card-text-sm"
-                  >توفير 20% بمناسبة عيد الأضحى</span
-                >
+                <p class="text-muted-ink text-xs mb-3">
+                  غير شاملة الدومين والاستضافة (تبدأ من 133 ريال لمدة عام)
+                </p>
+                <span class="discount-pill"> </span>
               </div>
-              <hr class="text-muted" />
-              <ul
-                class="list-unstyled d-flex flex-column gap-3 my-4 flex-grow-1"
-              >
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
+
+              <hr class="border-warm my-4" />
+
+              <ul class="list-unstyled hero-check-list d-flex flex-column gap-3 mb-4 flex-grow-1">
+                <li>
+                  <i class="bi bi-check2"></i>
                   <span>نظام تدوين مع تقسيم الأقسام والوسوم وعناوين مخصصة</span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
-                  <span
-                    >تضمين نظام نشرة بريدية متكامل يتيح لزوار مدونتك الاشتراك
+                <li>
+                  <i class="bi bi-check2"></i>
+                  <span>
+                    تضمين نظام نشرة بريدية متكامل يتيح لزوار مدونتك الاشتراك
                     ببريدهم الإلكتروني، مما يساعدك على الاحتفاظ بجمهورك وزيادة
-                    الزيارات المستمرة لمقالاتك.</span
-                  >
+                    الزيارات المستمرة لمقالاتك.
+                  </span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
+                <li>
+                  <i class="bi bi-check2"></i>
                   <span>تصميم متجاوب بالكامل مع الجوال والأجهزة اللوحية</span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
+                <li>
+                  <i class="bi bi-check2"></i>
                   <span>لوحة تحكم WordPress سهلة لإدارة المحتوى</span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
+                <li>
+                  <i class="bi bi-check2"></i>
                   <span>ربط حسابات التواصل الاجتماعي</span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
+                <li>
+                  <i class="bi bi-check2"></i>
                   <span>فيديو مسجل لشرح طريقة إدارة المدونة</span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
-                  <span> تقديم فترة دعم فني لمدة 7 أيام بعد إطلاق المدونة</span>
+                <li>
+                  <i class="bi bi-check2"></i>
+                  <span>تقديم فترة دعم فني لمدة 7 أيام بعد إطلاق المدونة</span>
                 </li>
               </ul>
+
               <a
-                href="https://wa.me/201117852122?text=أريد+طلب+باقة+المدونات"
+                href="https://wa.me/201117852122?text=%D8%A3%D8%B1%D9%8A%D8%AF+%D8%B7%D9%84%D8%A8+%D8%A8%D8%A7%D9%82%D8%A9+%D8%A7%D9%84%D9%85%D8%AF%D9%88%D9%86%D8%A7%D8%AA"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-outline-primary w-100 py-3 fw-bold rounded-3"
-                >ابدأ مشروعك الآن</a
+                class="btn btn-outline-warm w-100 py-3 fw-bold rounded-pill"
               >
+                ابدأ مشروعك الآن
+              </a>
             </div>
           </div>
 
-          <!-- الباقة الثانية: المدونات والمنصات المتقدمة (مميزة) -->
+          <!-- الباقة الثانية: باقة الشركات (مميزة) -->
           <div class="col-md-6 col-lg-5">
-            <div
-              class="card h-100 border border-2 border-primary-blue p-4 rounded-4 shadow position-relative custom-price-card"
-            >
-              <div class="mb-4 mt-2">
-                <h3 class="fw-bold text-dark-blue mb-2 fs-4">باقة الشركات</h3>
-                <p class="text-muted card-text-sm">
+            <div class="pricing-card featured h-100 p-4 p-lg-5 d-flex flex-column">
+              <div>
+                <h2 class="fw-bold text-dark-ink mb-2 fs-4">باقة الشركات</h2>
+                <p class="text-muted-ink card-text-sm mb-4">
                   الحل المثالي للمنشآت والشركات التي تبحث عن حضور رقمي يعزز
                   الموثوقية ويبرز الخدمات والشركاء بشكل رسمي.
                 </p>
-                <div class="d-flex align-items-baseline gap-2 my-3">
-                  <span class="text-muted card-text-sm"> تبدأ من </span>
-                  <span class="fs-1 fw-black text-primary-blue">1000 ر.س</span>
+                <div class="d-flex align-items-baseline gap-2 mb-1">
+                  <span class="text-muted-ink text-xs fw-medium">تبدأ من</span>
+                  <span class="fs-1 fw-black text-dark-ink">1500</span>
+                  <span class="fw-bold text-dark-ink">ر.س</span>
                 </div>
-                <div class="d-flex align-items-baseline gap-2 my-3">
-                  <span class="text-muted card-text-sm"> بدلا من</span>
-
-                  <span
-                    class="card-text text-decoration-line-through"
-                    style="font-size: 20px"
-                    >1250</span
-                  >
-                  <span class="text-muted card-text-sm"
-                    >غير شاملة الدومين والاستضافة (تبدأ من 133 ريال لمدة عام)</span
-                  >
+                <div class="text-muted-ink text-xs mb-1">
+                <span class="text-decoration-line-through"></span>
                 </div>
-                <span
-                  class="badge bg-light-blue text-dark-blue rounded-pill px-3 py-1 fw-semibold card-text-sm"
-                  >توفير 20% بمناسبة عيد الأضحى</span
-                >
+                <p class="text-muted-ink text-xs mb-3">
+                  غير شاملة الدومين والاستضافة (تبدأ من 133 ريال لمدة عام)
+                </p>
+                <span class="discount-pill">   </span>
               </div>
-              <hr class="text-muted" />
-              <ul
-                class="list-unstyled d-flex flex-column gap-3 my-4 flex-grow-1"
-              >
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
-                  <span
-                    >بناء هيكلية موقع متكاملة تعكس الهوية المؤسسية للمنشأة وتزيد
-                    من موثوقيتها الرقمية.</span
-                  >
+
+              <hr class="border-warm my-4" />
+
+              <ul class="list-unstyled hero-check-list d-flex flex-column gap-3 mb-4 flex-grow-1">
+                <li>
+                  <i class="bi bi-check2"></i>
+                  <span>
+                    بناء هيكلية موقع متكاملة تعكس الهوية المؤسسية للمنشأة وتزيد
+                    من موثوقيتها الرقمية.
+                  </span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
+                <li>
+                  <i class="bi bi-check2"></i>
                   <span>تصميم متجاوب بالكامل مع الجوال والأجهزة اللوحية</span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
+                <li>
+                  <i class="bi bi-check2"></i>
                   <span>لوحة تحكم WordPress سهلة لإدارة المحتوى</span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
-                  <span> فيديو مسجل مخصص لشرح إدارة الموقع</span>
+                <li>
+                  <i class="bi bi-check2"></i>
+                  <span>فيديو مسجل مخصص لشرح إدارة الموقع</span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
+                <li>
+                  <i class="bi bi-check2"></i>
                   <span>ربط نظام النشرات البريدية ونماذج اتصال متطورة</span>
                 </li>
-                <li class="d-flex align-items-center gap-2 card-text-sm">
-                  <i class="bi bi-check-circle-fill text-emerald"></i>
-                  <span
-                    >تقديم فترة دعم فني واستشارات مجانية وموسعة لمدة 7 أيام بعد
-                    إطلاق موقع</span
-                  >
+                <li>
+                  <i class="bi bi-check2"></i>
+                  <span>
+                    تقديم فترة دعم فني واستشارات مجانية وموسعة لمدة 7 أيام بعد
+                    إطلاق الموقع
+                  </span>
                 </li>
               </ul>
+
               <a
-                href="https://wa.me/201117852122?text=أريد+طلب+باقة+الشركات"
+                href="https://wa.me/201117852122?text=%D8%A3%D8%B1%D9%8A%D8%AF+%D8%B7%D9%84%D8%A8+%D8%A8%D8%A7%D9%82%D8%A9+%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-primary-blue w-100 py-3 fw-bold rounded-3 shadow-sm"
-                >اطلب الباقة المميزة</a
+                class="btn btn-brand w-100 py-3 fw-bold rounded-pill shadow-sm"
               >
+                اطلب الباقة المميزة
+              </a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. قسم الأسئلة الشائعة حول الدفع والتعاقد (FAQ) -->
-    <section class="py-5 bg-white">
+    <!-- 4. قسم الأسئلة الشائعة حول الأسعار والعمل (FAQ) -->
+    <section class="py-5 bg-surface-sand border-top border-warm">
       <div class="container py-4">
         <div class="text-center mx-auto mb-5" style="max-width: 600px">
-          <h2 class="fw-black text-dark-blue fs-2">
+          <h2 class="fw-black text-dark-ink fs-2 mb-2">
             أسئلة شائعة حول الأسعار والعمل
           </h2>
-          <p class="text-muted card-text-sm">
+          <p class="text-muted-ink card-text-sm m-0">
             إجابات واضحة ومباشرة لأبرز الاستفسارات المتكررة حول آلية الدفع
             والتنفيذ.
           </p>
@@ -290,14 +267,14 @@
         <div class="row justify-content-center">
           <div class="col-lg-9">
             <div
-              class="accordion accordion-flush border rounded-4 overflow-hidden shadow-sm"
+              class="accordion accordion-flush faq-accordion shadow-sm"
               id="pricingFAQ"
             >
-              <!-- سؤال 2 -->
+              <!-- سؤال 1 -->
               <div class="accordion-item">
                 <h3 class="accordion-header">
                   <button
-                    class="accordion-button collapsed fw-bold text-dark-blue py-3"
+                    class="accordion-button collapsed fw-bold py-3 px-4"
                     type="button"
                     data-bs-toggle="collapse"
                     data-bs-target="#faq2"
@@ -310,7 +287,7 @@
                   class="accordion-collapse collapse"
                   data-bs-parent="#pricingFAQ"
                 >
-                  <div class="accordion-body text-muted lh-lg card-text-sm">
+                  <div class="accordion-body text-muted-ink lh-lg card-text-sm px-4">
                     الأسعار المذكورة تغطي تكلفة التطوير، البرمجة، والتصميم فقط.
                     تكاليف حجز اسم النطاق (Domain) ومساحة الاستضافة (Hosting)
                     تكون على عاتق العميل، لكنني سأقوم بمساعدتك مجاناً في اختيار
@@ -320,11 +297,11 @@
                 </div>
               </div>
 
-              <!-- سؤال 3 -->
+              <!-- سؤال 2 -->
               <div class="accordion-item">
                 <h3 class="accordion-header">
                   <button
-                    class="accordion-button collapsed fw-bold text-dark-blue py-3"
+                    class="accordion-button collapsed fw-bold py-3 px-4"
                     type="button"
                     data-bs-toggle="collapse"
                     data-bs-target="#faq3"
@@ -337,7 +314,7 @@
                   class="accordion-collapse collapse"
                   data-bs-parent="#pricingFAQ"
                 >
-                  <div class="accordion-body text-muted lh-lg card-text-sm">
+                  <div class="accordion-body text-muted-ink lh-lg card-text-sm px-4">
                     إذا كان لديك مشروع ذو متطلبات برمجية خاصة، أو منصة بمواصفات
                     معينة لا تشملها الباقات، يسعدني جداً أن نتواصل سوياً عبر
                     الواتساب لشرح فكرتك بالكامل، وسأقوم بدراستها لتقديم عرض سعر
@@ -351,30 +328,26 @@
       </div>
     </section>
 
-    <!-- 6. الفوتر (Footer) -->
-    <footer
-      class="bg-dark-blue text-secondary-dark py-5 border-top border-secondary"
-    >
+    <!-- 5. الفوتر (Footer) -->
+    <footer class="site-footer py-4 py-md-5">
       <div
-        class="container d-flex flex-column flex-sm-row align-items-center justify-content-between gap-4 text-center text-sm-start"
+        class="container d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3 text-center text-sm-start"
       >
         <div class="text-white fw-bold fs-4">
-          يُوسُف<span class="text-emerald">.</span>
+          يُوسُف<span class="text-brand-green">.</span>
         </div>
-        <p class="text-xs text-white m-0">
-          &copy; جميع الحقوق محفوظة - يوسف ماهر.
-        </p>
-        <div class="d-flex gap-4 fs-6 justify-content-center">
+        <p class="text-xs m-0">&copy; جميع الحقوق محفوظة - يوسف ماهر.</p>
+        <div class="d-flex gap-4 text-xs justify-content-center">
           <a
             href="mailto:yousefmaher.dev@gmail.com"
-            class="text-secondary-dark text-decoration-none hover-white"
+            class="text-decoration-none"
             >Yousefmaher.dev@gmail.com</a
           >
           <a
             href="https://eg.linkedin.com/in/yousef-maher-81771b191"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-secondary-dark text-decoration-none hover-white"
+            class="text-decoration-none"
             >LinkedIn</a
           >
         </div>
@@ -383,7 +356,6 @@
 
     <!-- Bootstrap 5 Bundle JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- ملف الـ JS الخارجي -->
     <script src="js/script.js"></script>
   </body>
 </html>
