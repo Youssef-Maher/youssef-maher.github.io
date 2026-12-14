@@ -3,7 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>معرض الأعمال | مطور واجهات ووردبريس احترافي</title>
+    <meta
+      name="description"
+      content="معرض أعمال يوسف ماهر في تطوير مواقع الويب ومدونات ووردبريس الاحترافية."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%230d6245'/%3E%3C/svg%3E"
+    />
+    <title>معرض الأعمال | يوسف ماهر</title>
 
     <!-- Bootstrap 5 RTL -->
     <link
@@ -28,59 +37,50 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body class="bg-light">
+  <body>
     <!-- قائمة التنقل (Navbar) -->
-    <nav
-      class="navbar navbar-expand-lg sticky-top bg-white border-bottom custom-navbar"
-    >
+    <nav class="navbar navbar-expand-lg sticky-top custom-navbar">
       <div class="container py-2">
-        <a class="navbar-brand fw-black text-dark-blue fs-3" href="/">
-          يُوسُف<span class="text-emerald">.</span>
+        <a class="navbar-brand fw-black text-dark-ink fs-3" href="/">
+          يُوسُف<span class="text-brand-green">.</span>
         </a>
         <button
           class="navbar-toggler"
           type="button"
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="تبديل القائمة"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-medium gap-3">
             <li class="nav-item">
-              <a class="nav-link text-secondary-dark hover-blue" href="/"
-                >الرئيسية</a
-              >
+              <a class="nav-link" href="/">الرئيسية</a>
             </li>
             <li class="nav-item">
-              <a
-                class="nav-link text-secondary-dark hover-blue"
-                href="/#services"
-                >الخدمات</a
-              >
+              <a class="nav-link" href="/#services">الخدمات</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link text-primary-blue fw-bold" href="/porjects"
-                >معرض الأعمال</a
-              >
+              <a class="nav-link active-link" href="/projects">معرض الأعمال</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link text-secondary-dark hover-blue" href="/pricing"
-                >الأسعار
-              </a>
+              <a class="nav-link" href="/pricing">الأسعار</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link text-secondary-dark hover-blue" href="/#why-me"
-                >لماذا أنا؟</a
-              >
+              <a class="nav-link" href="/#why-me">لماذا أنا؟</a>
             </li>
           </ul>
           <div class="d-flex">
             <a
-              href="https://wa.me/201000000000"
+              href="https://wa.me/201117852122"
               target="_blank"
-              class="btn btn-emerald rounded-pill px-4 py-2 fw-bold shadow-sm d-flex align-items-center gap-2"
+              rel="noopener noreferrer"
+              class="btn btn-brand rounded-pill px-4 py-2 fw-bold shadow-sm d-inline-flex align-items-center gap-2"
             >
+              <i class="bi bi-whatsapp"></i>
               <span>تواصل واتساب</span>
             </a>
           </div>
@@ -89,411 +89,261 @@
     </nav>
 
     <!-- الهيدر الرئيسي لصفحة المشاريع -->
-    <header class="py-5 bg-white border-bottom">
+    <header class="py-5 bg-surface-cream border-bottom border-warm">
       <div class="container text-center py-4">
-        <span
-          class="badge bg-light-blue text-dark-blue px-3 py-2 rounded-pill fw-semibold mb-2"
-        >
+        <span class="pill-badge mb-3">
+          <span class="pill-dot"></span>
           تصفح
         </span>
-        <h1 class="fw-black text-dark-blue display-5 mb-3">معرض الأعمال</h1>
-        <p
-          class="text-muted max-w-3xl mx-auto fs-5"
-          style="max-width: 750px"
-        ></p>
+        <h1 class="fw-black text-dark-ink display-5 m-0">معرض الأعمال</h1>
       </div>
     </header>
 
-    <!-- قسم عرض المشاريع مع الفلترة -->
-    <section class="py-5">
-      <div class="container py-3">
-        <!-- أزرار تصفية المشاريع (Filters) -->
-        <!-- <div
-          class="d-flex flex-wrap justify-content-center gap-2 mb-5"
-          id="portfolio-flters"
-        >
-          <button
-            class="btn btn-primary-blue rounded-pill px-4 filter-btn active"
-            data-filter="all"
-          >
-            كل المشاريع
-          </button>
-          <button
-            class="btn btn-outline-secondary rounded-pill px-4 filter-btn"
-            data-filter="wp"
-          >
-            ووردبريس مخصص
-          </button>
-          <button
-            class="btn btn-outline-secondary rounded-pill px-4 filter-btn"
-            data-filter="frontend"
-          >
-            تطوير واجهات (Vue/JS)
-          </button>
-        </div> -->
-
-        <!-- شبكة عرض المشاريع بعد الإصلاح الهيكلي -->
+    <!-- قسم عرض المشاريع -->
+    <section class="py-5 bg-surface-sand">
+      <div class="container py-4">
         <div class="row g-4" id="portfolio-wrapper">
           <!-- مشروع 1 -->
-          <div class="col-md-4">
-            <div
-              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden custom-portfolio-card"
-            >
-              <div
-                class="card-gradient-bg h-48 d-flex align-items-center justify-content-center text-white p-4"
-              >
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 portfolio-card">
+              <div class="portfolio-thumb">
                 <img
-                  src="img/projects/hadwah.webp"
-                  alt=""
-                  width="100%"
-                  height="200px"
+                  src="img/projects/nadiim.webp"
+                  alt="معاينة موقع منصة نديم"
                 />
               </div>
-              <div
-                class="card-body d-flex flex-column justify-content-between p-4"
-              >
+              <div class="card-body p-4 d-flex flex-column justify-content-between">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold text-dark-ink m-0">منصة نديم</h2>
+                  <span class="tech-tag">WordPress</span>
+                </div>
                 <div>
-                  <h3 class="h5 fw-bold text-dark-blue mb-2">مجالس حظوة</h3>
-                  <p class="text-muted card-text-sm mb-4"></p>
-                </div>
-                <div class="d-flex gap-2">
-                  <span class="badge bg-light text-secondary border"
-                    >WordPress</span
-                  >
-                </div>
-                <div class="view">
                   <a
-                    href="https://hadwah.com/"
+                    href="https://nadiim.com/"
                     target="_blank"
-                    class="btn btn-view-project rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2"
+                    rel="noopener noreferrer"
+                    class="visit-link"
                   >
                     <span>زيارة الموقع</span>
-                    <i class="bi bi-arrow-up-left-circle-fill"></i>
+                    <i class="bi bi-arrow-up-left"></i>
                   </a>
                 </div>
               </div>
             </div>
           </div>
           <!-- مشروع 2 -->
-          <div class="col-md-4">
-            <div
-              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden custom-portfolio-card"
-            >
-              <div
-                class="card-gradient-bg h-48 d-flex align-items-center justify-content-center text-white p-4"
-              >
-                <img
-                  src="img/projects/nadiim.webp"
-                  alt=""
-                  width="100%"
-                  height="200px"
-                />
-              </div>
-              <div
-                class="card-body d-flex flex-column justify-content-between p-4"
-              >
-                <div>
-                  <h3 class="h5 fw-bold text-dark-blue mb-2">منصة نديم</h3>
-                  <p class="text-muted card-text-sm mb-4"></p>
-                </div>
-                <div class="d-flex gap-2">
-                  <span class="badge bg-light text-secondary border"
-                    >WordPress</span
-                  >
-                </div>
-                <div class="view">
-                  <a
-                    href="https://nadiim.com/"
-                    target="_blank"
-                    class="btn btn-view-project rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2"
-                  >
-                    <span>زيارة الموقع</span>
-                    <i class="bi bi-arrow-up-left-circle-fill"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- مشروع 3 -->
-          <div class="col-md-4">
-            <div
-              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden custom-portfolio-card"
-            >
-              <div
-                class="card-gradient-bg h-48 d-flex align-items-center justify-content-center text-white p-4"
-              >
-                <img
-                  src="img/projects/midad.webp"
-                  alt=""
-                  width="100%"
-                  height="200px"
-                />
-              </div>
-              <div
-                class="card-body d-flex flex-column justify-content-between p-4"
-              >
-                <div>
-                  <h3 class="h5 fw-bold text-dark-blue mb-2">شركة مداد</h3>
-                  <p class="text-muted card-text-sm mb-4"></p>
-                </div>
-                <div class="d-flex gap-2">
-                  <span class="badge bg-light text-secondary border"
-                    >WordPress</span
-                  >
-                </div>
-                <div class="view">
-                  <a
-                    href="https://midad.om/"
-                    target="_blank"
-                    class="btn btn-view-project rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2"
-                  >
-                    <span>زيارة الموقع</span>
-                    <i class="bi bi-arrow-up-left-circle-fill"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- مشروع 4 -->
-          <div class="col-md-4">
-            <div
-              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden custom-portfolio-card"
-            >
-              <div
-                class="card-gradient-bg h-48 d-flex align-items-center justify-content-center text-white p-4"
-              >
-                <img
-                  src="img/projects/almohassel.webp"
-                  alt=""
-                  width="100%"
-                  height="200px"
-                />
-              </div>
-              <div
-                class="card-body d-flex flex-column justify-content-between p-4"
-              >
-                <div>
-                  <h3 class="h5 fw-bold text-dark-blue mb-2">المحصل</h3>
-                  <p class="text-muted card-text-sm mb-4"></p>
-                </div>
-                <div class="d-flex gap-2">
-                  <span class="badge bg-light text-secondary border"
-                    >WordPress</span
-                  >
-                </div>
-                <div class="view">
-                  <a
-                    href="https://almohassel.org/"
-                    target="_blank"
-                    class="btn btn-view-project rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2"
-                  >
-                    <span>زيارة الموقع</span>
-                    <i class="bi bi-arrow-up-left-circle-fill"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- 5 -->
-          <div class="col-md-4">
-            <div
-              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden custom-portfolio-card"
-            >
-              <div
-                class="card-gradient-bg h-48 d-flex align-items-center justify-content-center text-white p-4"
-              >
-                <img
-                  src="img/projects/mershad.webp"
-                  alt=""
-                  width="100%"
-                  height="200px"
-                />
-              </div>
-              <div
-                class="card-body d-flex flex-column justify-content-between p-4"
-              >
-                <div>
-                  <h3 class="h5 fw-bold text-dark-blue mb-2">مركز مرشاد</h3>
-                  <p class="text-muted card-text-sm mb-4"></p>
-                </div>
-                <div class="d-flex gap-2">
-                  <span class="badge bg-light text-secondary border"
-                    >WordPress</span
-                  >
-                </div>
-                <div class="view">
-                  <a
-                    href="https://mershad.org/"
-                    target="_blank"
-                    class="btn btn-view-project rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2"
-                  >
-                    <span>زيارة الموقع</span>
-                    <i class="bi bi-arrow-up-left-circle-fill"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- 6 -->
-          <div class="col-md-4">
-            <div
-              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden custom-portfolio-card"
-            >
-              <div
-                class="card-gradient-bg h-48 d-flex align-items-center justify-content-center text-white p-4"
-              >
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 portfolio-card">
+              <div class="portfolio-thumb">
                 <img
                   src="img/projects/alshehri89.webp"
-                  alt=""
-                  width="100%"
-                  height="200px"
+                  alt="معاينة موقع مدونة د. عبدالله الشهري"
                 />
               </div>
-              <div
-                class="card-body d-flex flex-column justify-content-between p-4"
-              >
-                <div>
-                  <h3 class="h5 fw-bold text-dark-blue mb-2">
+              <div class="card-body p-4 d-flex flex-column justify-content-between">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold text-dark-ink m-0">
                     مدونة د. عبدالله الشهري
-                  </h3>
-                  <p class="text-muted card-text-sm mb-4"></p>
+                  </h2>
+                  <span class="tech-tag">WordPress</span>
                 </div>
-                <div class="d-flex gap-2">
-                  <span class="badge bg-light text-secondary border"
-                    >WordPress</span
-                  >
-                </div>
-                <div class="view">
+                <div>
                   <a
                     href="https://aboanas89.com/"
                     target="_blank"
-                    class="btn btn-view-project rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2"
+                    rel="noopener noreferrer"
+                    class="visit-link"
                   >
                     <span>زيارة الموقع</span>
-                    <i class="bi bi-arrow-up-left-circle-fill"></i>
+                    <i class="bi bi-arrow-up-left"></i>
                   </a>
                 </div>
               </div>
             </div>
           </div>
-          <!-- 7 -->
-          <div class="col-md-4">
-            <div
-              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden custom-portfolio-card"
-            >
-              <div
-                class="card-gradient-bg h-48 d-flex align-items-center justify-content-center text-white p-4"
-              >
+
+          <!-- مشروع 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 portfolio-card">
+              <div class="portfolio-thumb">
                 <img
                   src="img/projects/abdullahsalah.webp"
-                  alt=""
-                  width="100%"
-                  height="200px"
+                  alt="معاينة موقع مدونة د. عبدالله بن صلاح الشهري"
                 />
               </div>
-              <div
-                class="card-body d-flex flex-column justify-content-between p-4"
-              >
-                <div>
-                  <h3 class="h5 fw-bold text-dark-blue mb-2">
+              <div class="card-body p-4 d-flex flex-column justify-content-between">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold text-dark-ink m-0">
                     مدونة د. عبدالله بن صلاح الشهري
-                  </h3>
-                  <p class="text-muted card-text-sm mb-4"></p>
+                  </h2>
+                  <span class="tech-tag">WordPress</span>
                 </div>
-                <div class="d-flex gap-2">
-                  <span class="badge bg-light text-secondary border"
-                    >WordPress</span
-                  >
-                </div>
-                <div class="view">
+                <div>
                   <a
                     href="https://abdullahsalah.com/"
                     target="_blank"
-                    class="btn btn-view-project rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2"
+                    rel="noopener noreferrer"
+                    class="visit-link"
                   >
                     <span>زيارة الموقع</span>
-                    <i class="bi bi-arrow-up-left-circle-fill"></i>
+                    <i class="bi bi-arrow-up-left"></i>
                   </a>
                 </div>
               </div>
             </div>
           </div>
-          <!-- 8 -->
-          <div class="col-md-4">
-            <div
-              class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden custom-portfolio-card"
-            >
-              <div
-                class="card-gradient-bg h-48 d-flex align-items-center justify-content-center text-white p-4"
-              >
+
+          <!-- مشروع 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 portfolio-card">
+              <div class="portfolio-thumb">
                 <img
                   src="img/projects/saad992.webp"
-                  alt=""
-                  width="100%"
-                  height="200px"
+                  alt="معاينة موقع مدونة د. سعد الشمري"
                 />
               </div>
-              <div
-                class="card-body d-flex flex-column justify-content-between p-4"
-              >
-                <div>
-                  <h3 class="h5 fw-bold text-dark-blue mb-2">
+              <div class="card-body p-4 d-flex flex-column justify-content-between">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold text-dark-ink m-0">
                     مدونة د. سعد الشمري
-                  </h3>
-                  <p class="text-muted card-text-sm mb-4"></p>
+                  </h2>
+                  <span class="tech-tag">WordPress</span>
                 </div>
-                <div class="d-flex gap-2">
-                  <span class="badge bg-light text-secondary border"
-                    >WordPress</span
-                  >
-                </div>
-                <div class="view">
+                <div>
                   <a
                     href="https://saad992.com/"
                     target="_blank"
-                    class="btn btn-view-project rounded-pill px-4 py-2 fw-bold d-inline-flex align-items-center gap-2"
+                    rel="noopener noreferrer"
+                    class="visit-link"
                   >
                     <span>زيارة الموقع</span>
-                    <i class="bi bi-arrow-up-left-circle-fill"></i>
+                    <i class="bi bi-arrow-up-left"></i>
                   </a>
                 </div>
               </div>
             </div>
           </div>
-          <!-- يمكنك إضافة كتل مشاريع أخرى هنا بنفس الهيكل الفوقي مع تغيير data-category -->
+          <!-- مشروع 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 portfolio-card">
+              <div class="portfolio-thumb">
+                <img
+                  src="img/projects/hadwah.webp"
+                  alt="معاينة موقع مجالس حظوة"
+                />
+              </div>
+              <div class="card-body p-4 d-flex flex-column justify-content-between">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold text-dark-ink m-0">مجالس حظوة</h2>
+                  <span class="tech-tag">WordPress</span>
+                </div>
+                <div>
+                  <a
+                    href="https://hadwah.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="visit-link"
+                  >
+                    <span>زيارة الموقع</span>
+                    <i class="bi bi-arrow-up-left"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- مشروع 6 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 portfolio-card">
+              <div class="portfolio-thumb">
+                <img
+                  src="img/projects/midad.webp"
+                  alt="معاينة موقع شركة مداد"
+                />
+              </div>
+              <div class="card-body p-4 d-flex flex-column justify-content-between">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold text-dark-ink m-0">شركة مداد</h2>
+                  <span class="tech-tag">WordPress</span>
+                </div>
+                <div>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- مشروع 7 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 portfolio-card">
+              <div class="portfolio-thumb">
+                <img
+                  src="img/projects/almohassel.webp"
+                  alt="معاينة موقع المحصل"
+                />
+              </div>
+              <div class="card-body p-4 d-flex flex-column justify-content-between">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold text-dark-ink m-0">المحصل</h2>
+                  <span class="tech-tag">WordPress</span>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+
+          <!-- مشروع 8 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 portfolio-card">
+              <div class="portfolio-thumb">
+                <img
+                  src="img/projects/mershad.webp"
+                  alt="معاينة موقع مركز مرشاد"
+                />
+              </div>
+              <div class="card-body p-4 d-flex flex-column justify-content-between">
+                <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                  <h2 class="h5 fw-bold text-dark-ink m-0">مركز مرشاد</h2>
+                  <span class="tech-tag">WordPress</span>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
-    <!-- 6. الفوتر (Footer) -->
-    <footer
-      class="bg-dark-blue text-secondary-dark py-5 border-top border-secondary"
-    >
+
+    <!-- الفوتر (Footer) -->
+    <footer class="site-footer py-4 py-md-5">
       <div
-        class="container d-flex flex-column flex-sm-row align-items-center justify-content-between gap-4 text-center text-sm-start"
+        class="container d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3 text-center text-sm-start"
       >
         <div class="text-white fw-bold fs-4">
-          يُوسُف<span class="text-emerald">.</span>
+          يُوسُف<span class="text-brand-green">.</span>
         </div>
-        <p class="text-xs text-white m-0">
-          &copy; جميع الحقوق محفوظة - يوسف ماهر .
-        </p>
-        <div class="d-flex gap-4 fs-6 justify-content-center">
+        <p class="text-xs m-0">&copy; جميع الحقوق محفوظة - يوسف ماهر.</p>
+        <div class="d-flex gap-4 text-xs justify-content-center">
           <a
             href="mailto:yousefmaher.dev@gmail.com"
-            target="_blank"
-            class="text-secondary-dark text-decoration-none hover-white"
+            class="text-decoration-none"
             >Yousefmaher.dev@gmail.com</a
           >
           <a
             href="https://eg.linkedin.com/in/yousef-maher-81771b191"
             target="_blank"
-            class="text-secondary-dark text-decoration-none hover-white"
+            rel="noopener noreferrer"
+            class="text-decoration-none"
             >LinkedIn</a
           >
         </div>
       </div>
     </footer>
-    <!-- استدعاء ملفات جافاسكريبت المساعدة لـ Bootstrap -->
+
+    <!-- Bootstrap 5 Bundle JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
   </body>
 </html>
